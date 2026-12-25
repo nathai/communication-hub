@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy – Communication Hub</title>
+<meta name="description" content="What Communication Hub reads from your Google account, what it stores and how to remove it.">
+<style>
+  :root { color-scheme: light dark; --text: #1c1e21; --soft: #5b6168; --line: #dfe2e6; --bg: #ffffff; --link: #0b57d0; }
+  @media (prefers-color-scheme: dark) { :root { --text: #e6e8eb; --soft: #a3a9b1; --line: #33373d; --bg: #16181b; --link: #8ab4f8; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 24px 72px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 40px 0 8px; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  .lead { color: var(--soft); margin-bottom: 28px; }
+  a { color: var(--link); }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="lead">Communication Hub · Last updated: 25 December 2026</p>
+
+  <p>Communication Hub is a desktop app for macOS. It runs on your computer and has no server of its own. This page describes what the app does with data from your Google account when you turn on sync through Google Drive. If you do not turn sync on, the app does not connect to Google at all.</p>
+
+  <h2>What the app reads from your Google account</h2>
+  <ul>
+    <li><strong>Its own hidden app folder in your Google Drive.</strong> The app asks for one permission, <code>drive.appdata</code>. With it the app can read, write and delete only the files that it created in that folder. It cannot see, change or delete any other file in your Drive.</li>
+    <li><strong>The email address of the Google account you signed in with.</strong> The app reads it once after sign-in to show you which account is connected. It is kept in memory while the app runs. It is not saved to disk and not sent anywhere.</li>
+  </ul>
+  <p>The app does not read your Gmail, your contacts, your calendar or any other Google data.</p>
+
+  <h2>What the app stores in your Google Drive</h2>
+  <p>The app stores a few small files in its hidden app folder:</p>
+  <ul>
+    <li>one setup file, which holds a random value and a check value that the app uses to tell whether the sync password you typed is right;</li>
+    <li>one file for each of your message or mail accounts on each of your computers.</li>
+  </ul>
+  <p>Each account file holds:</p>
+  <ul>
+    <li>the IDs and times of the conversations, messages and mail that you marked,</li>
+    <li>the state of each mark: done, pinned, kept for later, waiting or seen,</li>
+    <li>the name of the computer that wrote the file,</li>
+    <li>if you choose to sync settings: your watch list and the priority rules you typed.</li>
+  </ul>
+  <p>The files never hold the text of a message or a mail, or the name of a sender.</p>
+  <p>Every account file is encrypted on your computer before it is sent, with AES-256-GCM. The key is made from a sync password that you choose. The password and the key are not sent to Google or to anyone else, so the files cannot be read without your password.</p>
+
+  <h2>What the app stores on your computer</h2>
+  <p>To stay signed in, the app keeps the following in a settings file that only your user account on the computer can read: the Google sign-in token, the ID and secret of the Google client you entered, and the encryption key.</p>
+
+  <h2>Who the data is shared with</h2>
+  <p>Nobody. The data moves only between your computer and Google's servers. The developer of Communication Hub does not receive it and has no access to it. The app has no analytics and no advertising. The data is not sold, not passed to any third party, and not used to train AI models.</p>
+
+  <h2>Google API Services User Data Policy</h2>
+  <p>Communication Hub's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>How long the data is kept and how to remove it</h2>
+  <p>The files stay in your Google Drive until you remove them. You can remove them and end the app's access at any time:</p>
+  <ul>
+    <li><strong>In the app:</strong> Settings › Sync › "Turn off" stops the sync on that computer. "Sign out" there cancels the Google sign-in token and removes it from the computer.</li>
+    <li><strong>In Google Drive:</strong> Settings › Manage apps › find the app › Options › "Delete hidden app data". This removes all files the app stored.</li>
+    <li><strong>In your Google account:</strong> <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> › find the app › remove access.</li>
+  </ul>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the new text is published on this page with a new date at the top.</p>
+
+  <h2>Contact</h2>
+  <p>For questions about this policy, write to the developer email address shown on the Google sign-in screen for this app.</p>
+
+  <footer>
+    <a href="index.html">Communication Hub</a>
+  </footer>
+</main>
+</body>
+</html>
